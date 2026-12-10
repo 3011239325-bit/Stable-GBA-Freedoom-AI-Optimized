@@ -79,4 +79,7 @@ Menu: Start
 - 游戏素材来自 [Freedoom](链接) 项目（BSD-3）
 - Change license from MIT to GPL-3.0
 
+- 注意
+- The data and assets used in this project are from the Freedoom project (https://github.com/freedoom/freedoom), which is licensed under the BSD 3-Clause License.
+
 
